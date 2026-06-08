@@ -1,9 +1,6 @@
 ## Hello, my name is Grant Lindquist.
-I am a Software Engineer with over one year of experience creating Full-Stack experiences for mobile and web.
-
-## My Technologies:
+I like making stuff.
 <div>
-
   <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="NextJs" alt="NextJs" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
@@ -18,6 +15,4 @@ I am a Software Engineer with over one year of experience creating Full-Stack ex
   <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git" alt="Git" width="40" height="40"/>
 </div>
-
-## Github Activity:
 [![GitHub Streak](https://streak-stats.demolab.com?user=GrantLindquist&theme=dark&hide_border=true&mode=weekly)](https://git.io/streak-stats)
